@@ -13,7 +13,7 @@ export default function DashboardLayout({
 
       <div className="flex flex-col flex-1">
         <Topbar />
-        <div className="p-8">{children}</div>
+        <div className="p-8 bg-[#EEF7FF]">{children}</div>
       </div>
     </div>
   );

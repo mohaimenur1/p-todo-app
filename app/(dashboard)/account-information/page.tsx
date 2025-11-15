@@ -10,7 +10,7 @@ export default function AccountInformation() {
       </h2>
 
       {/* Upload Section */}
-      <div className="flex items-center gap-6 border p-6 rounded-xl mb-10">
+      <div className="flex items-center gap-6 border border-[#9F9F9F] p-6 rounded-xl  mb-10">
         <div className="relative">
           <div className="w-28 h-28 bg-gray-300 rounded-full"></div>
 
@@ -25,7 +25,7 @@ export default function AccountInformation() {
       </div>
 
       {/* Form Section */}
-      <div className="border rounded-xl p-8 space-y-6">
+      <div className="border border-[#9F9F9F] rounded-xl p-8 space-y-6">
         <div className="flex gap-4">
           <InputField label="First Name" placeholder="Enter first name" />
           <InputField label="Last Name" placeholder="Enter last name" />
@@ -42,9 +42,9 @@ export default function AccountInformation() {
       </div>
 
       {/* Buttons */}
-      <div className="flex gap-4 mt-8">
-        <Button>Save Changes</Button>
-        <Button variant="secondary">Cancel</Button>
+      <div className="flex justify-center gap-4 mt-8">
+        <Button className="flex-1 w-32">Save Changes</Button>
+        <Button className="flex-1 w-32">Cancel</Button>
       </div>
     </div>
   );
